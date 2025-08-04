@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🛒 Shopping Cart</h1>
+
+    <div class="cart">
+      <div class="item">
+        <span class="like">&#10084;</span>
+        <p class="item-name">Item 1</p>
+        <p class="price">50</p>
+        <div class="controls">
+          <button class="minus">-</button>
+          <span class="quantity">1</span>
+          <button class="plus">+</button>
+        </div>
+        <button class="delete">Delete</button>
+      </div>
+
+      <div class="item">
+        <span class="like">&#10084;</span>
+        <p class="item-name">Item 2</p>
+        <p class="price">80</p>
+        <div class="controls">
+          <button class="minus">-</button>
+          <span class="quantity">1</span>
+          <button class="plus">+</button>
+        </div>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+    <h2>Total: <span id="total">0 DA</span></h2>
+
+    <script src="script.js"></script>
+  </body>
+</html>
